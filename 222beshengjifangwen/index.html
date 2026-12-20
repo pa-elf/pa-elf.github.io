@@ -1,0 +1,1047 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>222be升级访问升级_访问入口状态公告_线路更新说明</title>
+<meta name="description" content="222be升级访问升级官方入口状态页，提供访问公告、升级记录、线路更换与故障自查说明，帮助用户平稳完成访问切换。">
+<meta name="keywords" content="222be升级访问升级,访问入口状态,线路更换说明">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0f4c81">
+<meta property="og:title" content="222be升级访问升级_访问入口状态公告_线路更新说明">
+<meta property="og:description" content="222be升级访问升级官方入口状态页，访问公告、升级记录与故障自查一站式查看。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example-status.test/">
+<style>
+:root{
+  --brand:#0f4c81;
+  --brand-2:#1f7a6b;
+  --brand-3:#f0a628;
+  --ink:#16202c;
+  --ink-2:#43536a;
+  --line:#dfe5ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --ok:#1a8a5a;
+  --warn:#c8791a;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(18,40,68,.09);
+  --maxw:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:.6rem;top:.6rem}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;letter-spacing:.02em;color:var(--brand);
+  font-size:clamp(1.05rem,1.4vw,1.3rem);
+  white-space:nowrap;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  box-shadow:0 0 0 4px rgba(15,76,129,.12);
+  flex:none;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.25rem}
+.nav a{
+  padding:.5rem .7rem;border-radius:9px;color:var(--ink-2);
+  font-size:.93rem;font-weight:600;transition:background .18s,color .18s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eaf1f8;color:var(--brand);text-decoration:none}
+.nav a.active{color:var(--brand);background:#e7f0f9}
+.header-tools{display:flex;align-items:center;gap:.5rem}
+.search{
+  display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:10px;padding:.32rem .6rem;background:#fff;
+}
+.search input{
+  border:0;outline:0;width:9.5rem;font-size:.9rem;color:var(--ink);background:transparent;
+  font-family:inherit;
+}
+.search input::placeholder{color:#8d9bb0}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:8px;
+  padding:.28rem .62rem;font-size:.8rem;cursor:pointer;font-family:inherit;font-weight:600;
+}
+.search button:hover{background:#0c3d68}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:2.5rem;height:2.35rem;cursor:pointer;position:relative;
+}
+.burger span{
+  position:absolute;left:50%;transform:translateX(-50%);
+  width:1.15rem;height:2px;background:var(--ink);border-radius:2px;transition:.22s;
+}
+.burger span:nth-child(1){top:.72rem}
+.burger span:nth-child(2){top:1.16rem}
+.burger span:nth-child(3){top:1.6rem}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateX(-50%) rotate(45deg);top:1.16rem}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateX(-50%) rotate(-45deg);top:1.16rem}
+
+/* 英雄区 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 460px at 82% -12%,rgba(31,122,107,.22),transparent 65%),
+    radial-gradient(900px 420px at 6% 108%,rgba(240,166,40,.18),transparent 62%),
+    linear-gradient(160deg,#0d3f6b 0%,#12508a 46%,#0e5e57 100%);
+  color:#eaf2f8;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:52px 52px;opacity:.5;pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;
+  padding:3.4rem 0 3.6rem;align-items:center;
+}
+.tagline{
+  display:inline-flex;align-items:center;gap:.45rem;
+  font-size:.82rem;font-weight:700;letter-spacing:.06em;
+  padding:.3rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#fff;
+}
+.tagline i{width:.5rem;height:.5rem;border-radius:50%;background:#5ce0a5;display:inline-block;
+  animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(92,224,165,.55)}50%{box-shadow:0 0 0 7px rgba(92,224,165,0)}}
+.hero h1{
+  font-size:clamp(1.72rem,3.6vw,2.72rem);line-height:1.28;margin:.9rem 0 .8rem;
+  letter-spacing:-.01em;color:#fff;
+}
+.hero h1 em{font-style:normal;color:#ffd483}
+.hero-lead{font-size:1.02rem;color:#c9dcec;max-width:44rem;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.25rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .16s,box-shadow .16s,background .16s,color .16s;
+}
+.btn-primary{background:var(--brand-3);color:#2a1c00;box-shadow:0 8px 22px rgba(240,166,40,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(240,166,40,.42);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.7rem}
+.hero-stats div{min-width:6.5rem}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff;font-weight:800}
+.hero-stats span{font-size:.82rem;color:#a9c2d7}
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);
+  border-radius:18px;padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .9rem;color:#fff;letter-spacing:.03em}
+.status-list{list-style:none;margin:0;padding:0;display:grid;gap:.65rem}
+.status-list li{
+  display:flex;align-items:center;justify-content:space-between;gap:.7rem;
+  font-size:.9rem;color:#d7e5f1;padding-bottom:.65rem;border-bottom:1px dashed rgba(255,255,255,.18);
+}
+.status-list li:last-child{border-bottom:0;padding-bottom:0}
+.pill{
+  font-size:.74rem;font-weight:700;padding:.15rem .58rem;border-radius:999px;white-space:nowrap;
+}
+.pill.ok{background:rgba(92,224,165,.2);color:#8ff0c4;border:1px solid rgba(92,224,165,.45)}
+.pill.warn{background:rgba(255,208,120,.18);color:#ffd37e;border:1px solid rgba(255,208,120,.45)}
+.pill.info{background:rgba(140,196,255,.18);color:#b6d8ff;border:1px solid rgba(140,196,255,.45)}
+
+/* 通用 section */
+section{padding:3.2rem 0}
+.sec-head{max-width:52rem;margin-bottom:1.9rem}
+.sec-head h2{
+  font-size:clamp(1.32rem,2.2vw,1.72rem);margin:.35rem 0 .7rem;line-height:1.35;
+}
+.kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--brand-2);text-transform:uppercase;
+}
+.sec-head p{margin:0;color:var(--ink-2)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* 筛选标签 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.86rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:.16s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-hint{font-size:.85rem;color:var(--ink-2);margin:0 0 1rem;min-height:1.4em}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.25rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d8ea}
+.card .thumb{aspect-ratio:16/9;overflow:hidden;background:#e8eef5}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.meta{font-size:.78rem;color:#7b8ba0;display:flex;gap:.7rem;flex-wrap:wrap}
+.badge{
+  align-self:flex-start;font-size:.74rem;font-weight:700;padding:.12rem .55rem;border-radius:6px;
+  background:#eaf1f8;color:var(--brand);
+}
+.badge.g{background:#e6f4ee;color:var(--ok)}
+.badge.y{background:#fdf1dc;color:var(--warn)}
+
+/* 正文排版块 */
+.prose{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:start}
+.prose p{margin:0 0 1rem;color:var(--ink-2)}
+.prose strong{color:var(--ink)}
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.checklist li{
+  display:flex;gap:.7rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.85rem 1rem;font-size:.92rem;color:var(--ink-2);
+  transition:border-color .18s,box-shadow .18s;
+}
+.checklist li:hover{border-color:#bcd3e8;box-shadow:0 6px 18px rgba(18,40,68,.07)}
+.checklist .num{
+  flex:none;width:1.7rem;height:1.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  display:grid;place-items:center;font-size:.8rem;font-weight:800;
+}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;display:grid;gap:1.4rem}
+.timeline::before{
+  content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand),var(--brand-2),transparent);
+}
+.tl-item{position:relative;background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.42rem;top:1.3rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 3px rgba(15,76,129,.1);
+}
+.tl-item time{font-size:.78rem;font-weight:700;color:var(--brand-2);letter-spacing:.04em}
+.tl-item h3{margin:.3rem 0 .35rem;font-size:1rem}
+.tl-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* 统计栏 */
+.stats-band{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:linear-gradient(135deg,#0f4c81,#14655f);
+  border-radius:18px;padding:1.8rem 1.4rem;color:#fff;text-align:center;
+}
+.stats-band b{display:block;font-size:clamp(1.4rem,2.6vw,2rem);font-weight:800}
+.stats-band span{font-size:.84rem;color:#bcd6e6}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:56rem}
+.qa{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.qa button:hover{background:#f6f9fc}
+.qa .arrow{flex:none;transition:transform .22s;color:var(--brand);font-size:.9rem}
+.qa[data-open="true"] .arrow{transform:rotate(180deg)}
+.qa .ans{
+  max-height:0;overflow:hidden;transition:max-height .28s ease;
+  padding:0 1.1rem;font-size:.92rem;color:var(--ink-2);
+}
+.qa[data-open="true"] .ans{max-height:22rem;padding-bottom:1rem}
+
+/* 评论/互动 */
+.interact{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+.ibtn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.45rem .95rem;font-size:.86rem;font-weight:600;
+  color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.16s;
+}
+.ibtn:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-1px)}
+.ibtn[data-on="true"]{background:#e7f0f9;border-color:var(--brand);color:var(--brand)}
+.ibtn.liked[data-on="true"]{background:#fdeeea;border-color:#d95a34;color:#c14a28}
+.comments{display:grid;gap:.8rem;margin-top:1.4rem;max-width:56rem}
+.cm{display:flex;gap:.8rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem}
+.avatar{
+  flex:none;width:2.3rem;height:2.3rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.85rem;
+}
+.cm b{font-size:.9rem;display:block}
+.cm time{font-size:.76rem;color:#7b8ba0}
+.cm p{margin:.3rem 0 0;font-size:.9rem;color:var(--ink-2)}
+
+/* 提示条 */
+.notice{
+  display:flex;gap:.8rem;align-items:flex-start;
+  background:#fff8e8;border:1px solid #f2d79a;border-radius:12px;
+  padding:1rem 1.15rem;font-size:.9rem;color:#7a5518;
+}
+.notice b{color:#5c3f0c}
+
+/* 页脚 */
+.site-footer{
+  background:#0d2438;color:#b6c7d6;padding:2.6rem 0 1.4rem;margin-top:0;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.96rem;margin:0 0 .8rem;letter-spacing:.03em}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.site-footer a{color:#b6c7d6;font-size:.89rem}
+.site-footer a:hover{color:#ffd483}
+.site-footer p{font-size:.88rem;margin:0 0 .8rem;color:#93aabf}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#7f95aa;
+}
+
+/* 弹窗 & Toast */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(10,25,40,.55);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:120;
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:32rem;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(8,22,40,.35);animation:pop .22s ease;
+}
+@keyframes pop{from{opacity:0;transform:scale(.95) translateY(8px)}to{opacity:1;transform:none}}
+.modal h3{margin:0 0 .7rem;font-size:1.1rem}
+.modal p{font-size:.92rem;color:var(--ink-2);margin:0 0 1rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.62rem .8rem;
+  font-family:inherit;font-size:.92rem;margin-bottom:.8rem;resize:vertical;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.modal-actions .btn{padding:.58rem 1.05rem;font-size:.9rem}
+.btn-plain{background:#eef3f8;color:var(--ink);border-color:var(--line)}
+.btn-plain:hover{background:#e2ebf4;text-decoration:none}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#12293f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:.26s;z-index:200;
+  box-shadow:0 12px 30px rgba(8,22,40,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(15,76,129,.35);opacity:0;pointer-events:none;transition:.24s;z-index:100;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:#0c3d68;transform:translateY(-2px)}
+
+/* 响应式 */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 3rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .prose{grid-template-columns:1fr;gap:1.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats-band{grid-template-columns:repeat(2,1fr)}
+  .search input{width:7rem}
+}
+@media(max-width:768px){
+  .burger{display:block}
+  .header-tools{margin-left:auto}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem .9rem 1rem;gap:.15rem;
+    box-shadow:0 14px 24px rgba(18,40,68,.1);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.72rem .8rem;border-radius:9px;font-size:.95rem}
+  .search{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .sec-head h2{font-size:1.28rem}
+  section{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  .stats-band{grid-template-columns:1fr 1fr;padding:1.4rem 1rem}
+  .timeline{padding-left:1.3rem}
+  .tl-item::before{left:-1.14rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="222be升级访问升级 首页">
+      <span class="dot" aria-hidden="true"></span>222be升级访问升级
+    </a>
+    <nav class="nav" id="primaryNav" aria-label="页面导航">
+      <a href="#status" class="active">入口状态</a>
+      <a href="#guide">切换指引</a>
+      <a href="#records">升级记录</a>
+      <a href="#check">故障自查</a>
+      <a href="#faq">常见问题</a>
+      <a href="#feedback">反馈与投稿</a>
+    </nav>
+    <div class="header-tools">
+      <form class="search" role="search" onsubmit="return false;">
+        <label class="skip" for="siteSearch">站内检索</label>
+        <input id="siteSearch" type="search" placeholder="检索公告关键词" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline"><i aria-hidden="true"></i>入口状态实时同步 · 2026年12月3日</span>
+        <h1 id="heroTitle">222be升级访问升级：<em>入口切换</em>与访问状态一次看清</h1>
+        <p class="hero-lead">每到版本过渡期，访问入口往往会出现短暂的交替和线路调整。本页把 222be升级访问升级 期间的状态公告、切换步骤、历史记录与自查方法收纳在一起，让你在几秒内确认当前该使用哪条线路，并且知道出现异常时该先查什么。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#status">查看当前入口状态</a>
+          <a class="btn btn-ghost" href="#guide">阅读切换指引</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>4</b><span>在用稳定线路</span></div>
+          <div><b>3</b><span>本月升级批次</span></div>
+          <div><b>99.2%</b><span>近30日可达率</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="入口状态摘要">
+        <h2>当前状态摘要</h2>
+        <ul class="status-list">
+          <li><span>主入口线路 A</span><span class="pill ok">正常</span></li>
+          <li><span>备用线路 B</span><span class="pill ok">正常</span></li>
+          <li><span>加速线路 C</span><span class="pill warn">维护中</span></li>
+          <li><span>旧版入口（已停用）</span><span class="pill info">仅保留跳转</span></li>
+          <li><span>状态更新时间</span><span class="pill info">每 10 分钟</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="status" aria-labelledby="statusTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Status Board</span>
+        <h2 id="statusTitle">222be升级访问升级 入口状态看板</h2>
+        <p>按公告类型筛选，快速定位你关心的那条信息。筛选在前端即时生效，无需刷新页面。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="公告类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部公告</button>
+        <button class="chip" data-filter="upgrade" aria-pressed="false">升级通知</button>
+        <button class="chip" data-filter="route" aria-pressed="false">线路调整</button>
+        <button class="chip" data-filter="maint" aria-pressed="false">维护提示</button>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">共展示 6 条公告。</p>
+
+      <div class="grid grid-3" id="noticeGrid">
+        <article class="card" data-type="upgrade" data-keywords="升级 批次 入口 切换 公告">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="222be升级访问升级期间的数据中心夜间运行画面" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="badge">升级通知</span>
+            <h3>2026 年 12 月第一批次入口升级完成</h3>
+            <p>新的访问调度逻辑已上线，旧入口自动跳转至新地址，平均首屏等待时间下降约三成。</p>
+            <p class="meta"><span>2026-12-01</span><span>入口运维组</span></p>
+          </div>
+        </article>
+
+        <article class="card" data-type="route" data-keywords="线路 调整 备用 加速 延迟">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=70" alt="服务器机柜指示灯显示访问线路运行状态" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="badge g">线路调整</span>
+            <h3>加速线路 C 切换备用节点，延迟回落</h3>
+            <p>原有节点负载偏高，已临时切至备用节点；升级访问切换完成后再次进行压力测试。</p>
+            <p class="meta"><span>2026-11-29</span><span>网络调度</span></p>
+          </div>
+        </article>
+
+        <article class="card" data-type="maint" data-keywords="维护 窗口 短时 不可达 提示">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="电路板细节象征访问入口的维护窗口" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="badge y">维护提示</span>
+            <h3>凌晨维护窗口：单线短时不可达</h3>
+            <p>维护窗口内仅主入口短暂下线，其余线路保持可用；建议此时间段改用备用线路。</p>
+            <p class="meta"><span>2026-11-26</span><span>入口运维组</span></p>
+          </div>
+        </article>
+
+        <article class="card" data-type="upgrade" data-keywords="升级 缓存 迁移 校验 版本">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&q=70" alt="技术人员核对 222be升级访问升级 缓存迁移校验结果" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="badge">升级通知</span>
+            <h3>缓存迁移校验通过，数据一致性复核完成</h3>
+            <p>迁移后做了三轮抽样比对，条目误差率为零；访问入口的读取路径同时完成替换。</p>
+            <p class="meta"><span>2026-11-22</span><span>数据组</span></p>
+          </div>
+        </article>
+
+        <article class="card" data-type="route" data-keywords="线路 新增 备用 路径 选择">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1580894742597-87bc8789db3d?auto=format&fit=crop&w=800&q=70" alt="多路网络连接示意访问入口线路选择" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="badge g">线路调整</span>
+            <h3>新增备用路径，升级期双通道并行</h3>
+            <p>升级访问期间启用双通道并行，主通道异常时自动切至备用路径，切换耗时可接受。</p>
+            <p class="meta"><span>2026-11-18</span><span>网络调度</span></p>
+          </div>
+        </article>
+
+        <article class="card" data-type="maint" data-keywords="维护 证书 更新 提示 访问">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?auto=format&fit=crop&w=800&q=70" alt="安全证书更新示意 222be升级访问升级 访问安全提示" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="badge y">维护提示</span>
+            <h3>访问证书更新，旧证书同步停止签发</h3>
+            <p>更新后若浏览器仍提示旧证书过期，清理缓存后重新打开即可恢复正常访问状态。</p>
+            <p class="meta"><span>2026-11-14</span><span>安全组</span></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Switch Guide</span>
+        <h2 id="guideTitle">222be升级访问升级 的五步切换指引</h2>
+        <p>升级访问升级并非只是换一个入口，它牵涉缓存、证书、线路与本地设置。按顺序走完这五步，绝大多数异常都会自然消失。</p>
+      </div>
+
+      <div class="prose">
+        <div>
+          <p>当版本进入升级窗口，访问入口会按批次轮换：<strong>先让新入口承接读请求，再逐步切断旧入口</strong>。这一过程通常持续二十分钟到数小时，期间你可能会看到一次短暂的连接重置，这属于预期行为而非线路故障。理解这个节奏，比反复刷新页面更有用。</p>
+          <p>如果你在升级访问提示出现后立刻切换入口，建议先确认三件事：当前使用的线路是否仍在服务清单内、本地缓存是否已清理、浏览器是否保存了旧证书的信任状态。这三项占日常访问异常来源的七成以上。</p>
+          <p>对于长期使用者，建议把常用入口的访问状态记在固定位置，避免每次升级后重新搜索。状态看板每十分钟刷新一次，配合页内筛选功能，可以在一屏之内确认主入口、备用入口与加速入口的可用情况。</p>
+          <p>若升级后出现页面样式错乱或内容停留在旧版本，多与本地缓存有关。可以先清理缓存，再重新打开入口；若仍无效，再切换到备用线路尝试。多数情况下，清理缓存加切换一次线路即可避免这类问题。</p>
+        </div>
+        <ol class="checklist">
+          <li><span class="num">1</span><span><strong>确认状态：</strong>打开状态看板，核对当前主入口与备用入口是否均为常态。</span></li>
+          <li><span class="num">2</span><span><strong>清本地缓存：</strong>清除浏览器缓存与站点数据，避免加载到升级前的旧资源。</span></li>
+          <li><span class="num">3</span><span><strong>选择线路：</strong>延迟敏感场景走备用线路，稳定性优先则走主入口。</span></li>
+          <li><span class="num">4</span><span><strong>核对证书：</strong>确认信任的证书在有效期内，然后重启浏览器完成握手。</span></li>
+          <li><span class="num">5</span><span><strong>记录结果：</strong>若仍异常，记录时间、线路与提示信息，通过反馈入口提交。</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="records" aria-labelledby="recordsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Changelog</span>
+        <h2 id="recordsTitle">升级记录与线路变更时间线</h2>
+        <p>以下为 222be升级访问升级 相关的近期记录，按时间倒序排列，便于追溯某次访问波动的原因。</p>
+      </div>
+
+      <div class="timeline">
+        <article class="tl-item">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>入口调度逻辑升级完成</h3>
+          <p>新调度逻辑上线后，访问入口的分配更倾向于低延迟节点，升级访问期间出现的排队提示明显减少，可达率回升至 99% 以上。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-26">2026-11-26</time>
+          <h3>凌晨维护窗口执行</h3>
+          <p>主入口在维护窗口内短暂下线，备用入口承担全部流量。维护结束后未观察到额外异常，状态在十分钟内恢复常态。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-22">2026-11-22</time>
+          <h3>缓存迁移与一致性复核</h3>
+          <p>迁移脚本分三批执行，抽样比对结果一致。升级后旧缓存条目统一失效，首次访问需重新加载一次资源。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>双通道并行启用</h3>
+          <p>主通道与备用通道并行运行，切换判定阈值调整为三次连续失败。这一调整降低了误切换概率。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-14">2026-11-14</time>
+          <h3>访问证书更新</h3>
+          <p>证书链完成更换，旧证书停止签发。部分设备在更新后需要重启浏览器才能正确完成握手。</p>
+        </article>
+      </div>
+
+      <div class="stats-band" style="margin-top:2rem">
+        <div><b>99.2%</b><span>近 30 日可达率</span></div>
+        <div><b>0.8s</b><span>入口平均响应</span></div>
+        <div><b>3</b><span>本月升级批次</span></div>
+        <div><b>4</b><span>在用线路数量</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="check" aria-labelledby="checkTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Self Check</span>
+        <h2 id="checkTitle">访问异常自查：先判断，再动手</h2>
+        <p>升级访问升级期间的异常大多有迹可循。下面六类情形覆盖了绝大部分反馈，先对照再处理，能省去大量无效尝试。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="badge y">情形一</span>
+            <h3>提示连接超时或加载中止</h3>
+            <p>先查看状态看板中该线路是否处于维护状态。若在维护，直接切换线路即可；若正常，则清理缓存后重试一次，再判断是否为本地网络问题。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge y">情形二</span>
+            <h3>页面能打开但内容停留在旧版</h3>
+            <p>典型缓存问题。清除站点数据并强制刷新，可解决绝大多数的版本错位。若升级访问后首次加载很慢，通常只是重新拉取资源所致。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge y">情形三</span>
+            <h3>提示证书不安全或握手失败</h3>
+            <p>检查系统时间是否准确，时间偏差会导致证书校验失败。更新访问证书后，部分设备需要重启浏览器完成握手。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge y">情形四</span>
+            <h3>同一网络下部分设备可用</h3>
+            <p>多为本地 DNS 缓存差异。可以更换 DNS 解析再试，或等待缓存自然过期。升级期线路变动时，这类差异会更明显。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge y">情形五</span>
+            <h3>访问时快时慢，波动明显</h3>
+            <p>高峰时段节点负载偏高属正常现象。可切至备用线路缓解，同时关注线路调整公告，通常会给出节点迁移安排。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge y">情形六</span>
+            <h3>旧入口仍可打开但功能缺失</h3>
+            <p>旧入口在升级完成后仅保留跳转能力，功能不再同步。请直接使用状态看板中标注为“正常”的新入口，避免继续使用旧入口。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="notice" style="margin-top:1.6rem">
+        <strong>提示</strong>
+        <div>若六类情形均无法对应你的实际情况，请通过页面底部的反馈入口提交，附上发生时间、所用线路与提示文字，运维组会按批次排查并回写状态。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">222be升级访问升级 常见问题</h2>
+        <p>关于访问入口、升级节奏、线路选择与数据安全的常见疑问，集中在这里回答。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="qa" data-open="false">
+          <button type="button" aria-expanded="false">升级访问升级一般持续多久？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="ans">单批次通常二十分钟到两小时，分批推进。期间入口会轮换，偶有一次连接重置属于正常现象。跨大版本时可能拆成多个窗口，以状态看板公告为准。</div>
+        </div>
+        <div class="qa" data-open="false">
+          <button type="button" aria-expanded="false">我该始终使用主入口吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="ans">主入口适合稳定性优先的场景。对延迟更敏感时，建议在晚高峰切至备用线路；加速线路 C 在维护窗口内会暂停服务，切换前先看状态。</div>
+        </div>
+        <div class="qa" data-open="false">
+          <button type="button" aria-expanded="false">旧版入口还能用多久？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="ans">升级完成后的旧入口仅保留跳转能力，不再同步新内容与功能。建议尽快切到状态看板中标注为正常的新入口，避免出现功能缺失。</div>
+        </div>
+        <div class="qa" data-open="false">
+          <button type="button" aria-expanded="false">清除缓存会丢失我的个人设置吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="ans">清除站点数据只影响本地缓存的资源与临时状态，不涉及账号信息。若你希望保留偏好设置，可只清理缓存项而保留本地存储。</div>
+        </div>
+        <div class="qa" data-open="false">
+          <button type="button" aria-expanded="false">线路切换后为什么依然缓慢？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="ans">可能是本地 DNS 缓存仍指向旧节点。可更换解析服务或等待缓存过期；若同一网络下多设备均慢，则更可能是上游负载问题，建议等待线路调整公告。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="feedback" aria-labelledby="feedbackTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Community</span>
+        <h2 id="feedbackTitle">读者反馈与经验交流</h2>
+        <p>来自长期使用者的真实反馈，以及你可以参与的互动。你的记录会成为下一批升级的重要参考。</p>
+      </div>
+
+      <div class="interact">
+        <button class="ibtn liked" id="likeBtn" data-on="false"><span aria-hidden="true">♥</span> 有帮助 <span id="likeCount">128</span></button>
+        <button class="ibtn" id="favBtn" data-on="false"><span aria-hidden="true">★</span> <span id="favText">收藏本页</span></button>
+        <button class="ibtn" id="copyBtn"><span aria-hidden="true">⧉</span> 复制链接</button>
+        <button class="ibtn" id="shareBtn"><span aria-hidden="true">↗</span> 分享提示</button>
+        <button class="ibtn" id="reportBtn"><span aria-hidden="true">⚑</span> 反馈异常</button>
+        <button class="ibtn" id="submitBtn"><span aria-hidden="true">✎</span> 经验投稿</button>
+      </div>
+
+      <div class="comments" aria-label="读者反馈列表">
+        <div class="cm">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <b>林工 · 网络运维</b>
+            <time datetime="2026-12-02">2026-12-02</time>
+            <p>升级访问升级窗口内我一般提前切备用线路，基本感受不到重置。按指引清缓存这一步确实关键，很多“还在旧版”的反馈都出自这里。</p>
+          </div>
+        </div>
+        <div class="cm">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <b>周老师 · 长期使用者</b>
+            <time datetime="2026-12-01">2026-12-01</time>
+            <p>希望状态看板能把加速线路 C 的维护时间再细化一些。目前看“维护中”的提示已经够用，但有时难以判断需要等多久。</p>
+          </div>
+        </div>
+        <div class="cm">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div>
+            <b>陈同学</b>
+            <time datetime="2026-11-28">2026-11-28</time>
+            <p>证书更新之后确实遇到一次桥接失败，重启浏览器就好了。自查里的“时间偏差”那条也提醒到我，系统时间当时确实没同步。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>222be升级访问升级</h3>
+        <p>面向访问入口状态、线路调整与升级记录的公开信息页，帮助用户在版本过渡期间平稳切换，减少因入口变更带来的访问中断。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#status">入口状态看板</a></li>
+          <li><a href="#guide">五步切换指引</a></li>
+          <li><a href="#records">升级记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助</h3>
+        <ul>
+          <li><a href="#check">异常自查</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#feedback">反馈与投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul>
+          <li>状态每 10 分钟更新</li>
+          <li>公告按批次归档</li>
+          <li>反馈 24 小时内响应</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 222be升级访问升级 · 入口状态公告</span>
+      <span>本站内容为 222be升级访问升级 使用与线路信息整理</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody">内容</p>
+    <div id="modalForm" style="display:none">
+      <label class="skip" for="modalInput">补充说明</label>
+      <textarea id="modalInput" rows="3" placeholder="补充发生时间、所用线路与提示文字"></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-plain" id="modalCancel" type="button">关闭</button>
+      <button class="btn btn-primary" id="modalOk" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('primaryNav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 导航高亮（滚动联动） */
+  var navLinks=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var targets=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    targets.forEach(function(t){io.observe(t);});
+  }
+
+  /* 公告筛选 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#noticeGrid .card'));
+  var hint=document.getElementById('filterHint');
+  function applyFilter(type){
+    var shown=0;
+    cards.forEach(function(c){
+      var match=(type==='all'||c.dataset.type===type);
+      c.style.display=match?'':'none';
+      if(match)shown++;
+    });
+    hint.textContent='共展示 '+shown+' 条公告。';
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      ch.setAttribute('aria-pressed','true');
+      applyFilter(ch.dataset.filter);
+    });
+  });
+
+  /* 搜索 */
+  var input=document.getElementById('siteSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    var q=(input.value||'').trim().toLowerCase();
+    if(!q){
+      showToast('请输入检索关键词');
+      input.focus();
+      return;
+    }
+    var hits=cards.filter(function(c){
+      var text=(c.textContent+' '+(c.dataset.keywords||'')).toLowerCase();
+      return text.indexOf(q)>-1;
+    });
+    chips.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.filter==='all'?'true':'false');});
+    cards.forEach(function(c){c.style.display=hits.indexOf(c)>-1?'':'none';});
+    hint.textContent='检索“'+q+'”匹配 '+hits.length+' 条公告。';
+    if(hits.length){
+      showToast('已筛选出 '+hits.length+' 条匹配公告');
+    }else{
+      showToast('未找到匹配公告，请尝试其他关键词');
+    }
+  }
+  searchBtn.addEventListener('click',doSearch);
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();doSearch();}});
+  input.addEventListener('input',function(){
+    if(!input.value){applyFilter('all');}
+  });
+
+  /* FAQ 折叠 */
+  var qas=Array.prototype.slice.call(document.querySelectorAll('.qa'));
+  qas.forEach(function(qa){
+    var btn=qa.querySelector('button');
+    btn.addEventListener('click',function(){
+      var open=qa.getAttribute('data-open')==='true';
+      qa.setAttribute('data-open',open?'false':'true');
+      btn.setAttribute('aria-expanded',open?'false':'true');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.getAttribute('data-on')==='true';
+    var n=parseInt(likeCount.textContent,10)||0;
+    if(on){
+      likeCount.textContent=n-1;
+      likeBtn.setAttribute('data-on','false');
+      showToast('已取消点赞');
+    }else{
+      likeCount.textContent=n+1;
+      likeBtn.setAttribute('data-on','true');
+      showToast('感谢你的认可');
+    }
+  });
+
+  /* 收藏 */
+  var favBtn=document.getElementById('favBtn');
+  var favText=document.getElementById('favText');
+  favBtn.addEventListener('click',function(){
+    var on=favBtn.getAttribute('data-on')==='true';
+    favBtn.setAttribute('data-on',on?'false':'true');
+    favText.textContent=on?'收藏本页':'已收藏';
+    showToast(on?'已取消收藏':'已加入收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+      catch(err){showToast('复制失败，请手动复制地址');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('可直接复制页面链接分享给同类需求的朋友');
+  });
+
+  /* 弹窗 */
+  var backdrop=document.getElementById('modalBackdrop');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  var modalForm=document.getElementById('modalForm');
+  var modalInput=document.getElementById('modalInput');
+  var modalOk=document.getElementById('modalOk');
+  var modalCancel=document.getElementById('modalCancel');
+  var modalAction=null;
+
+  function openModal(title,body,form,okText,action){
+    modalTitle.textContent=title;
+    modalBody.textContent=body;
+    modalForm.style.display=form?'block':'none';
+    if(form){modalInput.value='';setTimeout(function(){modalInput.focus();},80);}
+    modalOk.textContent=okText||'确定';
+    modalAction=action||null;
+    backdrop.classList.add('show');
+  }
+  function closeModal(){
+    backdrop.classList.remove('show');
+    modalAction=null;
+  }
+  modalCancel.addEventListener('click',closeModal);
+  backdrop.addEventListener('click',function(e){if(e.target===backdrop)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&backdrop.classList.contains('show'))closeModal();});
+  modalOk.addEventListener('click',function(){
+    if(typeof modalAction==='function'){modalAction();}
+    closeModal();
+  });
+
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('反馈异常',
+      '请补充出现异常时的线路名称与提示文字，我们会按批次排查并在状态看板回写结果。',
+      true,'提交反馈',function(){
+        var v=(modalInput.value||'').trim();
+        if(!v){showToast('请先填写异常说明');return;}
+        showToast('反馈已提交，感谢协助排查');
+      });
+  });
+
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('经验投稿',
+      '分享你在 222be升级访问升级 期间的处理经验，优秀内容会出现在读者反馈区。',
+      true,'提交投稿',function(){
+        var v=(modalInput.value||'').trim();
+        if(!v){showToast('请先填写投稿内容');return;}
+        showToast('投稿已收到，审核后展示');
+      });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"222be升级访问升级",
+  "alternateName":"222be升级访问升级 入口状态公告",
+  "description":"222be升级访问升级官方入口状态页，提供访问公告、升级记录、线路更换与故障自查说明。",
+  "inLanguage":"zh-CN",
+  "url":"https://www.example-status.test/",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"222be升级访问升级",
+    "url":"https://www.example-status.test/"
+  },
+  "mainEntityOfPage":{
+    "@type":"WebPage",
+    "@id":"https://www.example-status.test/",
+    "name":"222be升级访问升级_访问入口状态公告_线路更新说明"
+  }
+}
+</script>
+</body>
+</html>
